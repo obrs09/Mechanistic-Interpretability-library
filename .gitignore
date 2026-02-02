@@ -1,0 +1,194 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE
+.vs/
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# CUDA compiled
+*.cubin
+*.fatbin
+*.ptx
+
+# Generated
+*.pch
+*.pdb
+*.ilk
+*.exp
+
+# Dependencies (managed separately)
+vendor/llama.cpp/
+vendor/imgui/
+vendor/glfw/
+vendor/glad/
+vendor/glm/
+vendor/fonts/*.ttf
+
+# Models (too large for git)
+models/
+*.gguf
+*.bin
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+############################
+# Build & CMake
+############################
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_*
+
+############################
+# Compiled binaries
+############################
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.lib
+*.a
+
+############################
+# CUDA / GPU artifacts
+############################
+*.ptx
+*.cubin
+*.fatbin
+*.nvcc
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+############################
+# Python virtual environments
+############################
+.venv/
+venv/
+env/
+conda/
+*.conda
+
+############################
+# Jupyter / analysis
+############################
+.ipynb_checkpoints/
+*.ipynb
+
+############################
+# Test / benchmark outputs
+############################
+pytest_cache/
+.coverage
+coverage.xml
+*.prof
+*.log
+benchmark_results/
+profiling/
+
+
+
+############################
+# Editor / IDE
+############################
+.vscode/
+.idea/
+*.code-workspace
+
+############################
+# Visual Studio (Windows)
+############################
+.vs/
+*.vcxproj*
+*.sln
+*.user
+*.filters
+*.obj
+*.ilk
+*.exp
+*.tlog
+*.idb
+*.opendb
+
+############################
+# macOS
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+
+############################
+# Linux
+############################
+*~
+.fuse_hidden*
+.directory
+
+############################
+# Runtime / user data
+############################
+models/
+*.gguf
+recordings/
+exports/
+cache/
+logs/
+
+############################
+# Temporary / debug files
+############################
+*.tmp
+*.swp
+*.bak
+*.old
+
+############################
+# Vendor overrides (optional)
+############################
+vendor/**/build/
+vendor/**/out/
